@@ -25,30 +25,26 @@ Story #1 introduces a single input and a single output - Age and Monthly Fee. Th
 
 #FRAMING 
 Text from from [Justin Rohrman](http://justinrohrman.com/blog/recap-of-whatda-and-qa-or-the-highway/)
-For the person giving the challenge: you have to address what the scope of the exercise should be.
 
-Here is one possibility
+> For the person giving the challenge: you have to address what the scope of the exercise should be.
 
-1. Design a test strategy or how would you test this. Actually write the strategy down
+> Here is one possibility
 
-2. Test for a couple of minutes using strategy
+> 1. Design a test strategy or how would you test this. Actually write the strategy down
+> 2. Test for a couple of minutes using strategy
+> 3. What did you find? Did the stuff you found matter? Why?
+> 4. If you had more time, what tests would you run?
+> 5. Debrief
 
-3. What did you find? Did the stuff you found matter? Why?
+> You could also do a survey of test techniques.
 
-4. If you had more time, what tests would you run?
+> * Domain
+> * Function
+> * Risk
+> * Load
+> * Security
 
-5. Debrief
-
-You could also do a survey of test techniques.
-
-* Domain
-* Function
-* Risk
-* Load
-* Security
-
-Maybe run the exercise a couple times, and see how the test strategy differs based on the identified technique.
-
+> Maybe run the exercise a couple times, and see how the test strategy differs based on the identified technique.
 
 
 
