@@ -4,8 +4,8 @@
 
 What to start right away, just go to the website. 
 - Application: [Story 1 - Sprint 1](http://whatda.herokuapp.com/story/1/sprint/1)
- - Instructions [For students](https://github.com/kgdesouz/whatda/wiki/SPRINT-1---STORY-1---For-students)
- - Instructions [For instructors](https://github.com/kgdesouz/whatda/wiki/SPRINT-1-STORY-1-For-instructors)
+ - Instructions [for students](https://github.com/kgdesouz/whatda/wiki/SPRINT-1---STORY-1---For-students)
+ - Instructions [for instructors](https://github.com/kgdesouz/whatda/wiki/SPRINT-1-STORY-1-For-instructors)
 -  Application: [Story 1 - Sprint 2](http://whatda.herokuapp.com/story/1/sprint/2)
 
 These exercises are designed to be run in a "agile" sort of way. Using iteration/sprints, discover information about the application. Make an assessment and report the information. Then move on to the next iteration/sprints
