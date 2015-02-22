@@ -4,6 +4,8 @@
 
 What to start right away, just go to the website. 
 - [Story 1 - Sprint 1](http://whatda.herokuapp.com/story/1/sprint/1)
+ - [SPRINT 1 - STORY 1 - For students]
+
 - [Story 1 - Sprint 2](http://whatda.herokuapp.com/story/1/sprint/2)
 
 These exercises are designed to be run in a "agile" sort of way. Using iteration/sprints, discover information about the application. Make an assessment and report the information. Then move on to the next iteration/sprints
@@ -37,5 +39,4 @@ Text from from [Justin Rohrman](http://justinrohrman.com/blog/recap-of-whatda-an
 > * Security
 
 > Maybe run the exercise a couple times, and see how the test strategy differs based on the identified technique.
-
 
